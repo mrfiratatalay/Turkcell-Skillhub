@@ -5,7 +5,7 @@
 Bir portfolyo projesinin en güçlü hâli, tek bir bağlantıyla açılıp denenebilen hâli. Ama SkillHub gerçek bir
 full-stack uygulama: bir Java API'si ve bir PostgreSQL veritabanı istiyor. Bunları sürekli açık tutmak bir
 sunucu ya da bulut hizmeti için düzenli ödeme demek. Ücretsiz katmanlar ise sunucuyu uykuya alıyor,
-veritabanını da bir süre sonra siliyor. İK uzmanının tıkladığı bağlantının bir dakika boyunca uyanmayı
+veritabanını da bir süre sonra siliyor. İnceleyen birinin tıkladığı bağlantının bir dakika boyunca uyanmayı
 beklemesi ya da boş bir hata sayfası göstermesi, hiç bağlantı vermemekten daha kötü.
 
 Yeni mezun biri olarak bu masrafı sürekli taşımak istemedim. Hedefim, sıfır maliyetle her zaman açık duran
@@ -15,7 +15,7 @@ bir demo ve gerçek sistemi görmek isteyen mühendisler için eksiksiz bir yold
 
 | Kim için | Ne | Nasıl |
 |---|---|---|
-| İK uzmanları ve ürünü merak eden herkes | [Canlı demo](https://skillhub-turkcell.vercel.app) | Tarayıcıda çalışır; kurulum, hesap ya da sunucu gerektirmez |
+| Ürünü merak eden herkes | [Canlı demo](https://skillhub-turkcell.vercel.app) | Tarayıcıda çalışır; kurulum, hesap ya da sunucu gerektirmez |
 | Yazılımcılar ve teknik mülakatçılar | Kaynak kod ve gerçek sistem | `docker compose up --build` ile PostgreSQL, API ve arayüz tek komutta ayağa kalkar |
 
 İki kanal da **aynı arayüz kodunu** kullanıyor. Fark yalnızca verinin nereden geldiğinde.

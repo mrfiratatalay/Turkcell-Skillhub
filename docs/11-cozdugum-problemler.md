@@ -136,7 +136,7 @@ yerine koyabiliyor; büyük "I" harfi Türkçe kurallarla küçültülünce nokt
 ## 12. Para harcamadan her zaman açık bir canlı demo
 
 **Problem.** Backend'i ve veritabanını sürekli açık tutmak para istiyor; ücretsiz katmanlar sunucuyu uyutuyor
-ya da veriyi siliyor. İK uzmanının tıkladığı bağlantı çalışmıyorsa projenin geri kalanının bir önemi yok.
+ya da veriyi siliyor. İnceleyen birinin tıkladığı bağlantı çalışmıyorsa projenin geri kalanının bir önemi yok.
 
 **Çözüm.** Arayüze ikinci bir veri katmanı yazdım: gerçek API ile aynı sözleşmeyi tarayıcıda karşılayan bir
 demo adaptörü. Vercel'deki canlı demo bu modda, sıfır maliyetle ve her zaman açık. Mod derleme anında seçildiği

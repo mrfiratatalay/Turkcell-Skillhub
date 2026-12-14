@@ -18,8 +18,8 @@ A night-themed, gamified digital-skills platform for young people.<br>
 ---
 
 My teammate Ayşe Mandıralı and I built SkillHub during the Trabzon night of Turkcell Code Night 2025 and took
-first place; I was the captain of our two-person team. This repository is the **second version, rewritten from scratch**: a real database, clean
-architecture on both sides, and a decision I can explain behind every screen.
+first place; I was the captain of our two-person team. After the contest I **rewrote the system from scratch on my own**;
+this repository is that second version: a real database, a layered backend, and the reasoning behind each technical decision in `docs/`.
 
 Every lesson is a star and every topic is a constellation. Pass a quiz and your star lights up. The XP you earn
 moves your **Night Clock** from 17:00 toward dawn, just like the 14-hour hackathon where the project was born.
@@ -53,7 +53,7 @@ like a code review, kept its [screenshots](eski/) as a memento and rebuilt the s
 5. **The database guards the rules too.** A partial unique index allows one correct option per question; a
    sign-up race on the same email ends in a clean `409`, not a `500`.
 6. **Open/Closed badges.** Each badge is a `BadgeRule` strategy; adding one never touches the evaluator.
-7. **AI that cannot make things up.** Claude sees only the learner's real progress, every suggestion is
+7. **AI that can only suggest lessons that exist.** Claude sees only the learner's real progress, every suggestion is
    checked against lessons the learner can open, and a deterministic rule engine answers on any failure.
 8. **Demo data through the real rules.** 30 fictional learners replay four weeks of history through the real
    `QuizService`.
@@ -61,7 +61,7 @@ like a code review, kept its [screenshots](eski/) as a memento and rebuilt the s
    exist, and every error is an RFC 9457 Problem Details response.
 10. **One frontend, two deployments.** The same UI runs as a zero-cost browser demo on Vercel and against the
     real API in Docker; API builds drop the demo code entirely.
-11. **Small, readable files.** Clean Architecture on both sides; no hand-written file exceeds 300 lines.
+11. **Small, readable files.** A layered backend and screen-based frontend folders; no hand-written file exceeds 300 lines.
 
 ## Architecture
 
@@ -106,8 +106,8 @@ and an honest list of limitations with a roadmap.
 
 ## Team
 
-Built by a two-person team: **Fırat Atalay**, team captain ([GitHub](https://github.com/mrfiratatalay)), and
-**Ayşe Mandıralı**.
+The hackathon version was built by a two-person team: **Fırat Atalay**, team captain ([GitHub](https://github.com/mrfiratatalay)), and
+**Ayşe Mandıralı**. This second version was rewritten by Fırat Atalay alone.
 
 SkillHub was born at Turkcell Academy's *Geleceği Yazanlar* Code Night 2025 in Trabzon. This is an independent
 portfolio project, not an official Turkcell product; Turkcell and Code Night are trademarks of their

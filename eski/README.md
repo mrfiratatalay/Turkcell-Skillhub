@@ -1,12 +1,12 @@
-# SkillHub · Eski Hâlimiz 🏆
+# SkillHub · Hackathon sürümü
 
-> **Turkcell CodeNight · Trabzon Birinciliği**
+> **Turkcell Code Night · Trabzon Birinciliği**
 > Bir gecede yazıp birincilik kazandığımız hâliyle SkillHub. Sıfırdan yeniden yazmadan önce, hatıra olarak.
 
 | | |
 |---|---|
 | **Yarışma gecesi** | 20 Kasım 2025, 20:13 → 21 Kasım 2025, 06:27 (ilk ve son commit) |
-| **Son commit** | `b2ebdb0` · *"I have been finished backend and frontend entegretion"* |
+| **Son commit** | `b2ebdb0` (yarışma gecesinin son commit'i) |
 | **Görüntülerin alındığı gün** | 9 Ekim 2026 |
 | **Backend** | Spring Boot 3.5.8 · Java 21 · PostgreSQL · Swagger |
 | **Frontend** | React 18 · TypeScript · Material UI 7 · Vite · Gemini API |
@@ -99,9 +99,9 @@
 
 ---
 
-## Gülümseten Detaylar 😄
+## Bilinen kusurlar
 
-Bir gecede yazılan her projede olduğu gibi, bunda da tatlı kusurlar vardı:
+Bir gecede yazılan her projede olduğu gibi, bunda da kusurlar vardı:
 
 - **Giriş ve kayıt gerçek değildi.** Kullanıcılar tarayıcının localStorage'ında tutuluyordu, demo şifreler de giriş ekranında yazıyordu.
 - **Liderlik tablosundaki isimler uydurmaydı.** Backend isimleri `null` döndürüyordu, frontend de rastgele isimler üretiyordu. Üstteki kartta "Ayşe · #12" yazarken listenin 12. sırasında "Berat Şimşek (Sen)" görünüyor.
@@ -113,7 +113,7 @@ Bir gecede yazılan her projede olduğu gibi, bunda da tatlı kusurlar vardı:
 - **Footer'da "© 2024" yazıyordu.** Yarışma 2025'teydi.
 - **Gemini anahtarı repoya commit'lenmişti.** Google onu "sızdırılmış" olarak işaretleyip kapattı. Bu yüzden AI Asistan, görüntülerde "AI servisi geçici olarak kullanılamıyor" uyarısıyla yedek önerilere düşüyor.
 
-Yine de bu hâliyle birinci olduk. 🥇
+Yine de bu hâliyle birinci olduk.
 
 ---
 

@@ -1,7 +1,6 @@
 # Demo turu: SkillHub'ı 5 dakikada tanı
 
-Bu sayfayı teknik bilgi gerektirmeden SkillHub'ı gezmek isteyenler için yazdım. Özellikle işe alım
-sürecinde projeme bakan İK uzmanlarının, hiçbir şey kurmadan her modülü deneyebilmesini istedim.
+Bu sayfa, hiçbir şey kurmadan SkillHub'ın her modülünü gezmek isteyenler için.
 
 ## Neye bakıyorsun?
 

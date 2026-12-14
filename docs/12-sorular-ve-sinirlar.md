@@ -48,7 +48,7 @@ kullanım için soru havuzu, şıkların karıştırılması ve cevapları ancak
 
 ### Yapay zekâ çökerse ya da yanlış bir şey söylerse?
 
-Öğrenci bunu fark etmez. Claude'un her önerisi, öğrencinin gerçekten açabileceği derslerle karşılaştırılıyor.
+Öğrenci yine geçerli öneriler görür. Claude'un her önerisi, öğrencinin gerçekten açabileceği derslerle karşılaştırılıyor.
 Geçersiz öneri, ret, zaman aşımı ya da anahtar yokluğunda deterministik kural motoru cevap veriyor.
 Ayrıntı: [Gece Rehberi](07-gece-rehberi.md).
 

@@ -59,7 +59,6 @@ v2'ye başlamadan önce kendime birkaç kural koydum. Bu dokümanlardaki kararla
    birbirine bağlayacak. Projeyi denemek isteyen kimse makinesine Java ya da Node kurmak zorunda kalmayacak.
 6. **Önce tasarım.** Ekranlar netleşmeden veri modeli çizilmeyecek. Backend, arayüzün gerçekten ihtiyaç
    duyduğu veriye göre şekillenecek.
-7. **Geçmişe dokunulmayacak.** `eski/` klasörü o gecenin hatırası olarak olduğu gibi kalacak.
 
 ## v2 neyi farklı yapıyor
 
@@ -86,6 +85,5 @@ Bu saat, projenin doğduğu 14 saatlik geceye bir selam. Türkiye'nin gece harit
 
 ## Ekip
 
-SkillHub bir takım işi. Code Night'ı takım arkadaşım Ayşe Mandıralı ile birlikte kazandık; iki kişilik
-takımımızın kaptanıydım. Projeyi geliştirmeye de birlikte devam ediyoruz. Bu dokümanlarda teknik kararları
-kendi bakış açımdan anlatıyorum.
+Code Night'ı takım arkadaşım Ayşe Mandıralı ile birlikte kazandık; iki kişilik takımımızın kaptanıydım.
+Yarışmadan sonra platformu tek başıma sıfırdan yeniden yazdım; bu dokümanlardaki kararlar bana ait.

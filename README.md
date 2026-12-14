@@ -7,7 +7,7 @@
 ### Her ders bir yıldız. Gökyüzünü sen aydınlat.
 
 Gençlere dijital beceri kazandıran, gece temalı ve oyunlaştırılmış bir öğrenme platformu.<br>
-**🏆 Turkcell Code Night 2025 · Trabzon birincisi**
+**🏆 Turkcell Code Night 2025 · Trabzon birincisi · İstanbul All-Star finalisti**
 
 [**Canlı demo**](https://skillhub-turkcell.vercel.app) ·
 [Dokümanlar](docs/README.md) ·
@@ -28,8 +28,8 @@ Gençlere dijital beceri kazandıran, gece temalı ve oyunlaştırılmış bir �
 ---
 
 SkillHub'ı Turkcell Code Night 2025'in Trabzon gecesinde takım arkadaşım Ayşe Mandıralı ile geliştirdik ve
-birinci olduk; iki kişilik takımımızın kaptanıydım. Bu repo, o gece yazdığımız hackathon projesinin **sıfırdan yeniden yazılmış ikinci sürümü**:
-gerçek bir veritabanı, iki tarafta da temiz bir mimari ve her ekranın arkasında anlatılabilir bir karar.
+birinci olduk; iki kişilik takımımızın kaptanıydım. Yarışmadan sonra sistemi **tek başıma sıfırdan yeniden yazdım**;
+bu repo o ikinci sürüm: gerçek bir veritabanı, katmanlı bir backend ve her teknik kararın gerekçesi `docs/` altında.
 
 Her ders gökyüzünde bir yıldız, her konu bir takımyıldız. Bir dersin quiz'ini geçtiğinde yıldızın yanar.
 Kazandığın XP ile **Gece Saati** 17:00'den şafağa ilerler, tıpkı projenin doğduğu 14 saatlik gece gibi.
@@ -113,7 +113,7 @@ gibi baştan sona inceledim, ekran görüntülerini [`eski/`](eski/) klasöründ
 
 ## Mühendislik tarafında öne çıkanlar
 
-Mülakatlarda en sevdiğim konular; her biri bu repodaki koda dayanıyor:
+Teknik açıdan öne çıkanlar; her biri bu repodaki koda dayanıyor:
 
 1. **XP bir defter, sayaç değil.** `xp_events` yalnızca eklenir. Toplam, seviye ve sıralamalar her okumada
    buradan türetilir; kopyalanıp senkron dışı kalabilecek bir puan yok. → [Veritabanı](docs/04-veritabani.md)
@@ -131,16 +131,16 @@ Mülakatlarda en sevdiğim konular; her biri bu repodaki koda dayanıyor:
    ile biter.
 7. **Rozetler Strategy deseniyle.** Her rozet bir `BadgeRule`; yeni rozet eklemek değerlendiriciye dokunmadan
    yeni bir sınıf yazmak demek.
-8. **Uyduramayan yapay zekâ.** Claude yalnızca öğrencinin gerçek ilerlemesini görür, her önerisi açılabilir
+8. **Yalnızca var olan dersleri önerebilen yapay zekâ.** Claude yalnızca öğrencinin gerçek ilerlemesini görür, her önerisi açılabilir
    derslerle karşılaştırılır; ret, hata ya da anahtar yokluğunda kural motoru devreye girer.
    → [Gece Rehberi](docs/07-gece-rehberi.md)
 9. **Gerçek kurallarla üretilen demo verisi.** 30 kurgusal öğrencinin dört haftalık geçmişi gerçek
    `QuizService` üzerinden oynatılır; tek bir satır elle eklenmez.
-10. **Güvenli varsayılanlar.** Kimlik yalnızca token'dan (`@CurrentUser`), IDOR tasarım gereği imkânsız;
+10. **Güvenli varsayılanlar.** Kimlik yalnızca token'dan (`@CurrentUser`), kişisel uçlarda `{id}` parametresi olmadığı için IDOR'a açık yol yok;
     zamanlamaya dayanıklı giriş; her hata RFC 9457 Problem Details. → [Güvenlik](docs/06-guvenlik.md)
 11. **Tek arayüz, iki dağıtım.** Aynı kod Vercel'de backend'siz demo, Docker'da gerçek API ile çalışır; API
     derlemesinde demo kodu pakete hiç girmez. → [Yayın stratejisi](docs/09-yayin-stratejisi.md)
-12. **Küçük, okunur dosyalar.** İki tarafta da Clean Architecture; elle yazılan hiçbir dosya 300 satırı geçmez.
+12. **Küçük, okunur dosyalar.** Backend'de katmanlı mimari, frontend'de ekran bazlı klasörler; elle yazılan hiçbir dosya 300 satırı geçmez.
     → [Mimari](docs/03-mimari.md)
 
 ## Mimari
@@ -223,7 +223,7 @@ docker-compose.yml  Bütün sistem tek komutla
 
 ## Ekip
 
-SkillHub'ı Code Night gecesi iki kişilik bir takım olarak geliştirdik ve birlikte kazandık:
+Code Night takımı (hackathon sürümü iki kişilik takımla yazıldı; bu ikinci sürümü Fırat tek başına yazdı):
 
 - **Fırat Atalay** · takım kaptanı · [GitHub](https://github.com/mrfiratatalay)
 - **Ayşe Mandıralı** · takım arkadaşı
